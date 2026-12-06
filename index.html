@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUMB — Botanical Hand Cream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Marquee -->
+  <div class="marquee-bar" aria-label="Brand announcement">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+        <span>healthcare</span>
+        <span>crumb</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Pill Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <div class="nav-pills-left">
+        <button type="button" class="pill-btn" data-nav="shop">shop now</button>
+        <button type="button" class="pill-btn" data-nav="merch">merch</button>
+        <button type="button" class="pill-btn" data-nav="discover">discover</button>
+      </div>
+      <div class="nav-pills-right">
+        <button type="button" class="pill-btn pill-cart" id="open-cart-btn" aria-label="Open shopping cart">
+          cart (<span id="header-cart-count">0</span>)
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Dynamic View Root -->
+  <main id="app-root"></main>
+
+  <!-- Footer (Exact CRUMB Olive & Giant Wordmark) -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>HELP</h4>
+          <ul>
+            <li><button type="button" class="footer-link" data-modal="faqs">FAQS</button></li>
+            <li><button type="button" class="footer-link" data-modal="returns">RETURNS</button></li>
+            <li><button type="button" class="footer-link" data-modal="contacts">CONTACTS</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <ul>
+            <li><button type="button" class="footer-link" data-nav="shop">OUR PRODUCTS</button></li>
+            <li><button type="button" class="footer-link" data-nav="discover">OUR MISSION</button></li>
+            <li><button type="button" class="footer-link" data-modal="careers">CAREERS</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>SOCIAL MEDIA</h4>
+          <ul>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-link">INSTAGRAM</a></li>
+            <li><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="footer-link">TIKTOK</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <span class="footer-wordmark">CRUMB</span>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="micro-label">YOUR BAG</span>
+        <h2 class="drawer-title">Cart (<span id="drawer-cart-count">0</span>)</h2>
+      </div>
+      <button type="button" class="pill-btn pill-sm" id="close-cart-btn">close ✕</button>
+    </div>
+
+    <div class="shipping-meter" id="shipping-meter">
+      <p class="shipping-meter-text" id="shipping-meter-text"></p>
+      <div class="shipping-bar-track">
+        <div class="shipping-bar-fill" id="shipping-bar-fill"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cart-items-container"></div>
+
+    <div class="drawer-upsell" id="cart-upsell"></div>
+
+    <div class="drawer-footer" id="cart-footer">
+      <div class="promo-row">
+        <input
+          type="text"
+          id="drawer-promo-input"
+          class="crumb-input"
+          placeholder="Promo code (try CRUMB10)"
+          aria-label="Promo code"
+        />
+        <button type="button" class="pill-btn pill-sm" id="drawer-promo-apply">apply</button>
+      </div>
+      <p class="promo-feedback" id="drawer-promo-feedback"></p>
+
+      <div class="drawer-totals">
+        <div class="total-line">
+          <span>Subtotal</span>
+          <span id="drawer-subtotal">$0.00</span>
+        </div>
+        <div class="total-line" id="drawer-discount-row" hidden>
+          <span>Promo (CRUMB10)</span>
+          <span id="drawer-discount">-$0.00</span>
+        </div>
+        <div class="total-line">
+          <span>Botanical Shipping</span>
+          <span id="drawer-shipping">$0.00</span>
+        </div>
+        <div class="total-line total-line-grand">
+          <span>Estimated Total</span>
+          <span id="drawer-total">$0.00</span>
+        </div>
+      </div>
+
+      <button type="button" class="pill-btn pill-dark pill-block" id="proceed-checkout-btn">
+        Proceed to Checkout <span>↗</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Editorial Info Modal (FAQs, Returns, Contacts, Careers, Trio Merch) -->
+  <div class="modal-backdrop" id="info-modal-backdrop" hidden>
+    <div class="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+      <div class="info-modal-header">
+        <h3 id="info-modal-title">Info</h3>
+        <button type="button" class="pill-btn pill-sm" id="close-info-modal">close ✕</button>
+      </div>
+      <div class="info-modal-body" id="info-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="crumb-toast" id="crumb-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
