@@ -28,7 +28,6 @@ window.CRUMB_DATA = {
       surfaceColor: "#E89AB5",
       surfaceSoft: "#FBEAF0",
       cardImage: "assets/card-strawberry.jpg",
-      handImage: "assets/hand-strawberry.jpg",
       closeupImage: "assets/closeup-strawberry.jpg",
       cutoutImage: "assets/spotlight-strawberry.png",
       shortDescription:
@@ -89,7 +88,6 @@ window.CRUMB_DATA = {
       surfaceColor: "#F6EF9C",
       surfaceSoft: "#FEFCE8",
       cardImage: "assets/card-raspberry.jpg",
-      handImage: "assets/hand-raspberry.jpg",
       closeupImage: "assets/closeup-raspberry.jpg",
       cutoutImage: "assets/spotlight-raspberry.png",
       shortDescription:
@@ -150,7 +148,6 @@ window.CRUMB_DATA = {
       surfaceColor: "#A5C393",
       surfaceSoft: "#F0F5EC",
       cardImage: "assets/card-matcha.jpg",
-      handImage: "assets/hand-matcha.jpg",
       closeupImage: "assets/closeup-matcha.jpg",
       cutoutImage: "assets/spotlight-matcha.png",
       shortDescription:

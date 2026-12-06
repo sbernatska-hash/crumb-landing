@@ -547,7 +547,7 @@
                     />
                     <img
                       class="lotion-img-hand"
-                      src="${escapeHtml(p.handImage)}"
+                      src="${escapeHtml(p.closeupImage)}"
                       alt="Hand holding ${escapeHtml(p.name)} hand cream"
                     />
                   </div>
@@ -884,7 +884,7 @@
                 <article class="lotion-card" data-open-product="${escapeHtml(p.slug)}">
                   <div class="lotion-media" style="background: ${p.surfaceColor}; aspect-ratio: 4 / 3;">
                     <img class="lotion-img-default" src="${escapeHtml(p.cardImage)}" alt="${escapeHtml(p.name)}" />
-                    <img class="lotion-img-hand" src="${escapeHtml(p.handImage)}" alt="Hand holding ${escapeHtml(p.name)}" />
+                    <img class="lotion-img-hand" src="${escapeHtml(p.closeupImage)}" alt="Hand holding ${escapeHtml(p.name)}" />
                   </div>
                   <div class="lotion-card-footer">
                     <span class="lotion-card-title" style="color: ${p.accentColor};">${escapeHtml(p.name)}</span>
